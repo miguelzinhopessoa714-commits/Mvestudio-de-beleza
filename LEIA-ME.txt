@@ -1,0 +1,26 @@
+SITE DEMONSTRACAO - MVStudio de Beleza
+
+COMO ABRIR NO COMPUTADOR
+Dê dois cliques no index.html.
+
+COMO VER NO CELULAR
+O arquivo no computador não abre no celular. Publique em uma hospedagem:
+- Netlify Drop (app.netlify.com/drop): arraste a pasta com index.html e robots.txt.
+- Hostinger, Cloudflare Pages ou GitHub Pages: envie os arquivos para a raiz do site.
+Para compartilhar um link, o site precisa estar em uma hospedagem acessível pela internet. Nada foi publicado automaticamente.
+
+ANTES DE MOSTRAR AO CLIENTE
+No index.html, procure "const BIZ" e preencha sellerName (seu nome) e seller (seu WhatsApp com 55 + DDD). Sem isso, o botão "Gostou? Fale com..." fica escondido.
+Confirme com o salão: WhatsApp (88) 99616-9853, horários (terça a sábado, 9h às 18h) e endereço.
+
+O QUE É EXEMPLO NESTA VERSAO
+Lista de serviços (marcada "Exemplo"), galeria "Sua foto aqui" e depoimentos de exemplo. Mensagens enviadas pelo WhatsApp começam com "[TESTE DA DEMONSTRAÇÃO]".
+
+COMO ALTERAR (no index.html, bloco de scripts)
+- Serviços: lista SERVICES. Preço opcional em centavos (price: 8000 = R$ 80,00). Sem preço aparece "Valor sob consulta".
+- WhatsApp e horários: BIZ (wa e hours; dia da semana 0 = domingo).
+- Efeitos: siteConfig (true/false). Cores e fontes: variáveis no início do CSS (:root).
+- Fotos: crie a pasta images/ e troque os blocos "Sua foto aqui" por imagens (./images/foto.webp).
+
+DA DEMONSTRACAO PARA A VERSAO FINAL
+Use a pasta OFICIAL, sem faixa, sem noindex e sem exemplos.
